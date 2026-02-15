@@ -1,0 +1,7 @@
+HTTP/1.1 200 OK
+Content-Length: 8933
+Content-Type: application/pdf
+Date: Thu, 12 Feb 2026 15:40:15 GMT
+Server: Kestrel
+Content-Disposition: attachment; filename=testPDF_Version.5.x-1.7.pdf; filename*=UTF-8''testPDF_Version.5.x-1.7.pdf
+

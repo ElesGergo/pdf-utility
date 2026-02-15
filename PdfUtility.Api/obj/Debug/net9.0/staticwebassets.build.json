@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "09cf6iyUadypBR4cmviLBFaXCgchWmRl/apMI5k330Y=",
+  "Source": "PdfUtility.Api",
+  "BasePath": "_content/PdfUtility.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
